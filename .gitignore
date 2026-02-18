@@ -1,0 +1,5 @@
+node_modules/
+.vscode/
+/test-results/
+/.playwright-cli/
+.ignore/
